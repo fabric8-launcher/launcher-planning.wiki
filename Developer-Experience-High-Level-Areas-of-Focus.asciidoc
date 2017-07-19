@@ -1,0 +1,25 @@
+= Developer Experience High Level Areas of Focus
+
+== Priority for Production Launch
+The following capabilities deserve the top tier attention and any work supporting their completion is implicitly encouraged.
+
+[options="header"]
+|=======================
+|Issue|Owner|Link
+|launch.openshift.io Hosting on OSD|https://github.com/gastaldi[@gastaldi]|https://github.com/openshiftio/appdev-planning/issues/37[#37]
+|Community and Product Runtimes|https://github.com/quintesse[@quintesse]|https://github.com/openshiftio/appdev-planning/issues/41[#41]
+|Support OSO Pro|https://github.com/gastaldi[@gastaldi]|https://github.com/openshiftio/appdev-planning/issues/39[#39]
+|OSIO Security Realm|https://github.com/gastaldi[@gastaldi]|https://github.com/openshiftio/appdev-planning/issues/42[#42]
+|ARQ-based Testing Strategy|https://github.com/Ladicek[@Ladicek]|https://github.com/openshiftio/appdev-planning/issues/43[#43]
+|Metrics|https://github.com/quintesse[@quintesse]|https://github.com/openshiftio/appdev-planning/issues/13[#13]
+|=======================
+
+== OSIO Alignment
+The following are part of our ongoing effort to align LOSIO and OSIO, and must be given attention at a reasonable rate to pay back technical debt and ensure a common story across platforms.  Work on these is second only to production launch blockers, but we should be making steady progress here through each LOSIO release.
+
+[options="header"]
+|=======================
+|Issue|Owner|Link
+|Support Fabric8 Pipeline Library|https://github.com/Ladicek[@Ladicek]|https://github.com/openshiftio/appdev-planning/issues/35[#35]
+|Automated Booster Integration Process|https://github.com/edewit[@edewit]|https://github.com/openshiftio/appdev-planning/issues/44[#44]
+|=======================
