@@ -22,4 +22,5 @@ The following are part of our ongoing effort to align LOSIO and OSIO, and must b
 |Issue|Owner|Link
 |Support Fabric8 Pipeline Library|https://github.com/Ladicek[@Ladicek]|https://github.com/openshiftio/appdev-planning/issues/35[#35]
 |Automated Booster Integration Process|https://github.com/edewit[@edewit]|https://github.com/openshiftio/appdev-planning/issues/44[#44]
+|Move to fabric8-launch|https://github.com/ALRubinger[@ALRubinger]|https://github.com/openshiftio/appdev-planning/issues/45[#45]
 |=======================
