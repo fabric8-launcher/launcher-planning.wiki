@@ -8,6 +8,7 @@ The following capabilities deserve the top tier attention and any work supportin
 |Issue|Owner|Link
 |launch.openshift.io Hosting on OSD|https://github.com/gastaldi[@gastaldi]|https://github.com/openshiftio/appdev-planning/issues/37[#37]
 |Community and Product Runtimes|https://github.com/quintesse[@quintesse]|https://github.com/openshiftio/appdev-planning/issues/41[#41]
+|Productized Java s2i Image|https://github.com/Ladicek[@Ladicek]|https://github.com/openshiftio/appdev-planning/issues/36
 |Support OSO Pro|https://github.com/gastaldi[@gastaldi]|https://github.com/openshiftio/appdev-planning/issues/39[#39]
 |OSIO Security Realm|https://github.com/gastaldi[@gastaldi]|https://github.com/openshiftio/appdev-planning/issues/42[#42]
 |ARQ-based Testing Strategy|https://github.com/Ladicek[@Ladicek]|https://github.com/openshiftio/appdev-planning/issues/43[#43]
