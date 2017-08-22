@@ -6,6 +6,7 @@ The following capabilities deserve the top tier attention and any work supportin
 [options="header"]
 |=======================
 |Issue|Owner|Link
+|s2i instead of Jenkins Pipelines|https://github.com/quintesse[@quintesse]|https://github.com/openshiftio/appdev-planning/issues/53[#53]
 |launch.openshift.io Hosting on OSD|https://github.com/gastaldi[@gastaldi]|https://github.com/openshiftio/appdev-planning/issues/37[#37]
 |All users logged into RHD|https://github.com/edewit[@edewit]|https://github.com/openshiftio/appdev-planning/issues/48[#48]
 |Community and Product Runtimes|https://github.com/quintesse[@quintesse]|https://github.com/openshiftio/appdev-planning/issues/41[#41]
